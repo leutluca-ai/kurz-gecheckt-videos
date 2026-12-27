@@ -21,3 +21,5 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 - Titel ab y 440 (Oberkante nicht über y 240, sonst Überlappung mit dem Banner); Umlaute brauchen oben mehr Platz.
 - Alles selbst zeichnen: keine fremden Fotos, Clips oder Musik, keine echten Personen nachbilden.
 - Bei ernsten Themen mit Toten: ruhige Bilder, kein Effekt auf Opferzahlen.
+- Bequemster Aufbau: `shots([[bild,bild],[bild],...])` mit einem Bild je Satz, `bild=(u,t,d,o)=>{...}` (u = Zeit im Bild, d = Satzlänge, o = Sprechbeginn). Titelpaar mit `T2(u,o,d,'ZEILE 1','ZEILE 2',{f:.5})`, das ordnet die Zeilen selbst an. Auf Karten `c1:WT,c2:'#FF8A7A'`, auf Dunkel `dk:1`. Ende: `abspann(['Quellen: ...'])`. Vorlagen: `bebenrot_s.js`, `polarrot_s.js`, `keltenrot_s.js`.
+- Europa- und Deutschlandkarte: `node karte_bauen.js`, dann `cp europa_karte.js name_karte.js`; Hilfen `dmap`, `karte`, `KP`, `pin`.

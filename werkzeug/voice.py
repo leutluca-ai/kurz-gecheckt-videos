@@ -5,7 +5,7 @@ from faster_whisper import WhisperModel
 sys.path.insert(0,"."); from scripts import V
 k=sys.argv[1]; T=60.0
 v=PiperVoice.load("lokal/de_DE-thorsten-high.onnx"); sr=v.config.sample_rate
-W=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=4)
+W=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=int(__import__("os").environ.get("OMP_NUM_THREADS",4)))
 def syn(t,ls):
     a=np.concatenate([c.audio_float_array for c in v.synthesize(t,SynthesisConfig(length_scale=ls,noise_scale=.6,noise_w_scale=.7))])
     i=np.where(abs(a)>.012)[0]; a=a[max(0,i[0]-1200):i[-1]+2200].copy()

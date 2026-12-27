@@ -15,3 +15,6 @@ neujahr.json
 q.png
 kubarot.js
 kubarot.json
+*rot.js
+!stil_rot.js
+*rot.json

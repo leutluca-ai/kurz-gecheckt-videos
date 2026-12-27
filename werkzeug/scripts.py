@@ -24,3 +24,41 @@ V["kubarot"]=[[("Ein Kriegsschiff der USA.",None),("Nur zwölf Kilometer vor Kub
 [("Der Präsident von Kuba sagt: Wir kapitulieren nicht.",None)],
 [("Einen Angriff gibt es bisher nicht.",None),("Aber die Lage ist angespannt.",None)],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+END=[("Hättest du es gewusst?",None),("Folge für mehr Wissen!",None)]
+V["bebenrot"]=[[("Hier bebt die Erde fast täglich.",None),("Und zwar mitten in Deutschland!",None)],
+[("Vierter Dezember, sieben Uhr einunddreißig: Ein Beben der Stärke drei rüttelt den Schwarzwald wach.","4. Dezember, 7.31 Uhr, ein Beben der Stärke 3 rüttelt den Schwarzwald wach."),("Rund fünfhundert Meldungen in einer Stunde.","Rund 500 Meldungen in einer Stunde.")],
+[("Meistens merkst du davon gar nichts.",None),("Spürbar wird es nur etwa einmal im Monat.",None)],
+[("Der Grund? Afrika!",None),("Die Erdplatte drückt nach Norden, gegen Europa.",None),("So sind auch die Alpen entstanden.",None)],
+[("Der Druck staut sich an alten Rissen im Gestein.",None),("Bis es nachgibt. Ein Ruck, und die Erde bebt.",None)],
+[("Wie stark kann das werden?",None),("In Waldkirch waren es fünf Komma vier.","In Waldkirch waren es 5,4."),("In Basel, im Mittelalter, sogar bis zu sechs Komma neun.","In Basel im Mittelalter sogar bis zu 6,9.")],
+[("Kommt das große Beben?",None),("Sehr selten, aber ausgeschlossen ist es nicht.",None),("Vorhersagen kann es niemand.",None)],END]
+V["riesrot"]=[[("Diese Stadt liegt mitten in einem Asteroidenkrater.",None),("Und zwar in Bayern!",None)],
+[("Vor rund fünfzehn Millionen Jahren rast ein Asteroid auf die Erde zu.","Vor rund 15 Millionen Jahren rast ein Asteroid auf die Erde zu."),("Er ist etwa einen Kilometer groß, und siebzigtausend Kilometer pro Stunde schnell.","Er ist etwa einen Kilometer groß und 70.000 Kilometer pro Stunde schnell.")],
+[("Dann der Einschlag!",None),("Der Krater ist rund fünfundzwanzig Kilometer breit.","Der Krater ist rund 25 Kilometer breit.")],
+[("Lange dachten alle: Das war ein Vulkan.",None),("Erst um neunzehnhundertsechzig fanden Forscher den Beweis: ein Mineral, das extremen Druck braucht.","Erst um 1960 fanden Forscher den Beweis, ein Mineral, das extremen Druck braucht.")],
+[("Sogar Astronauten kamen hierher.",None),("Neunzehnhundertsiebzig übten sie im Krater für ihre Reise zum Mond.","1970 übten sie im Krater für ihre Reise zum Mond.")],
+[("Und jetzt wird es verrückt: In der Kirche stecken winzige Diamanten!",None),("Sie entstanden beim Einschlag, und sitzen heute in den Steinen der Mauern.",None)],
+[("Reich wirst du damit aber nicht.",None),("In der ganzen Kirche stecken nur etwa fünfhundert Gramm.","In der ganzen Kirche stecken nur etwa 500 Gramm.")],END]
+V["oktorot"]=[[("Dieses Tier hat drei Herzen, blaues Blut und acht schlaue Arme.",None),("Der Oktopus!",None)],
+[("Aber wozu drei Herzen?",None),("Zwei davon pumpen das Blut durch die Kiemen.",None),("Das dritte versorgt den Rest des Körpers.",None)],
+[("Beim Schwimmen macht das dritte Herz sogar Pause.",None),("Deshalb krabbelt der Oktopus lieber über den Boden.",None)],
+[("Und das blaue Blut?",None),("Bei uns färbt Eisen das Blut rot.",None),("Beim Oktopus steckt Kupfer darin, und das macht es blau.",None)],
+[("Er hat rund fünfhundert Millionen Nervenzellen, etwa so viele wie ein Hund.","Er hat rund 500 Millionen Nervenzellen, etwa so viele wie ein Hund."),("Zwei Drittel davon sitzen in den Armen!",None)],
+[("Sein Hautmuster wechselt er blitzschnell, in nur zweihundert Millisekunden.","Sein Hautmuster wechselt er blitzschnell, in nur 200 Millisekunden."),("Dabei ist er selbst wahrscheinlich farbenblind.",None)],
+[("Und Knochen hat er keine.",None),("Deshalb passt er sogar durch winzige Spalten.",None)],END]
+V["polarrot"]=[[("Der Himmel über Deutschland leuchtet.",None),("Und schuld daran ist die Sonne!",None)],
+[("Zehnter Mai zweitausendvierundzwanzig: Der stärkste Sonnensturm seit rund zwanzig Jahren trifft die Erde.","10. Mai 2024, der stärkste Sonnensturm seit rund 20 Jahren trifft die Erde."),("Polarlichter leuchten sogar bis zu den Alpen.",None)],
+[("Alles beginnt auf der Sonne.",None),("Sie schleudert eine riesige Wolke aus geladenen Teilchen ins All.",None)],
+[("Nach etwa ein bis drei Tagen ist die Wolke bei uns.",None),("Das Magnetfeld der Erde lenkt viele Teilchen zu den Polen.",None)],
+[("Dort treffen sie auf die Luft, und die beginnt zu leuchten.",None),("Grün in etwa hundert Kilometern Höhe.","Grün in etwa 100 Kilometern Höhe."),("Und rot noch weiter oben, ab etwa zweihundert.","Und rot noch weiter oben, ab etwa 200.")],
+[("Bei uns siehst du oft nur das rote Licht.",None),("Denn das grüne liegt hinter dem Horizont.",None)],
+[("Im Jahr achtzehnhundertneunundfünfzig war es noch extremer.","Im Jahr 1859 war es noch extremer."),("Da sah man Polarlichter bis in die Karibik, und Telegrafen sprühten Funken.",None)],END]
+V["keltenrot"]=[[("Das sieht aus wie Schrott.",None),("Ist aber ein Schatz!",None)],
+[("Zweitausendneunzehn holt ein Bagger in Oberösterreich rostiges Eisen aus dem Kies.","2019 holt ein Bagger in Oberösterreich rostiges Eisen aus dem Kies."),("Mindestens fünfhundert Barren, über eine Tonne schwer.","Mindestens 500 Barren, über eine Tonne schwer.")],
+[("Es ist der größte bekannte Fund dieser Art in Europa.",None)],
+[("Für die Kelten war das Rohstoff zum Schmieden.",None),("Genug für etwa fünfhundert Schwerter.","Genug für etwa 500 Schwerter.")],
+[("Aber wie kam das Eisen in die Donau?",None),("Forscher vermuten ein Schiffsunglück, vor mehr als zweitausend Jahren.","Forscher vermuten ein Schiffsunglück vor mehr als 2000 Jahren.")],
+[("Die Spur führt nach Bayern, nach Manching.",None),("Dort lag eine große Keltenstadt, mit eigenem Eisen.",None),("Bewiesen ist das aber noch nicht.",None)],
+[("Und das Schiff?",None),("Davon fehlt bis heute jede Spur.",None)],END]
+V["neujahrrot"]=V["neujahr"]
