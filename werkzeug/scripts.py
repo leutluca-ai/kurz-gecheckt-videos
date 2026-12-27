@@ -62,3 +62,11 @@ V["keltenrot"]=[[("Das sieht aus wie Schrott.",None),("Ist aber ein Schatz!",Non
 [("Die Spur führt nach Bayern, nach Manching.",None),("Dort lag eine große Keltenstadt, mit eigenem Eisen.",None),("Bewiesen ist das aber noch nicht.",None)],
 [("Und das Schiff?",None),("Davon fehlt bis heute jede Spur.",None)],END]
 V["neujahrrot"]=V["neujahr"]
+
+V["steuerrot"]=[[("Dein Lohnzettel für Januar muss vielleicht neu gemacht werden.",None),("Denn die Steuerreform verspätet sich.",None)],
+[("Eigentlich sollten viele Menschen ab Januar weniger Steuern zahlen.",None),("Doch der Bundestag hat das Gesetz noch nicht beschlossen.",None)],
+[("Deshalb wird erst einmal nach den alten Regeln gerechnet.",None)],
+[("Die Steuergewerkschaft schätzt: Rund sechsundvierzig Millionen Abrechnungen müssen später korrigiert werden.","Die Steuergewerkschaft schätzt, rund 46 Millionen Abrechnungen müssen später korrigiert werden.")],
+[("Union und SPD streiten noch über die Reform.",None),("Eine Entscheidung könnte Ende Januar fallen.",None)],
+[("Dann soll die Entlastung rückwirkend gelten.",None),("Sicher ist das aber noch nicht.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
