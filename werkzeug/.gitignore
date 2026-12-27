@@ -1,0 +1,12 @@
+lokal/
+sh/
+__pycache__/
+*.wav
+*.mp4
+*.png
+*.T
+*.log
+*_vo.json
+k*.txt
+kuba.js
+kuba.json
