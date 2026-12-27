@@ -7,3 +7,11 @@ V["kuba"]=[[("Eilmeldung! Vor Kuba wurde ein Kriegsschiff der USA gesichtet.",No
 [("Kubas Präsident sagt: Wir werden nicht kapitulieren.",None)],
 [("Wichtig: Einen Angriff gibt es bisher nicht.",None)],
 [("Folge uns, dann bleibst du auf dem Laufenden!",None)]]
+
+V["neujahr"]=[[("Warum beginnt das neue Jahr ausgerechnet heute?",None)],
+[("Im alten Rom startete das Jahr zuerst im März.",None),("Darum steckt im Dezember das Wort für zehn.",None)],
+[("Dann verlegten die Römer den Start auf den ersten Januar.",None),("An diesem Tag traten die neuen Konsuln ihr Amt an.",None)],
+[("Der Januar ist nach dem Gott Janus benannt.",None),("Er schaut gleichzeitig zurück und nach vorn.",None)],
+[("Im Mittelalter gab es dann ein großes Durcheinander.",None),("Mal war Neujahr an Weihnachten, mal erst im März.",None)],
+[("Erst im sechzehnten Jahrhundert setzte sich der erste Januar bei uns durch.",None)],
+[("Frohes neues Jahr!",None),("Folge für mehr Wissen!",None)]]
