@@ -15,3 +15,12 @@ V["neujahr"]=[[("Warum beginnt das neue Jahr ausgerechnet heute?",None)],
 [("Im Mittelalter gab es dann ein großes Durcheinander.",None),("Mal war Neujahr an Weihnachten, mal erst im März.",None)],
 [("Erst im sechzehnten Jahrhundert setzte sich der erste Januar bei uns durch.",None)],
 [("Frohes neues Jahr!",None),("Folge für mehr Wissen!",None)]]
+
+V["kubarot"]=[[("Ein Kriegsschiff der USA.",None),("Nur zwölf Kilometer vor Kuba.",None)],
+[("Touristen filmen es an Heiligabend von einem Kreuzfahrtschiff.",None)],
+[("Die USA sprechen von einer Übung.",None)],
+[("Doch gleichzeitig verlegen sie Tankflugzeuge nach Florida.",None),("Mindestens zweiundzwanzig Stück.",None)],
+[("Präsident Trump will in den nächsten Wochen entscheiden:",None),("Greift das Militär ein?",None)],
+[("Der Präsident von Kuba sagt: Wir kapitulieren nicht.",None)],
+[("Einen Angriff gibt es bisher nicht.",None),("Aber die Lage ist angespannt.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
