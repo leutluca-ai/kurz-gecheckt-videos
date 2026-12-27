@@ -1,0 +1,16 @@
+// STIL: rot
+BADGE='EILMELDUNG';BADGE2='27.12.';ALARM='EILMELDUNG   +++   HACKER-ANGRIFF AUF VODAFONE';
+function hacker(x,y,s,t){G(()=>{c.beginPath();c.moveTo(-330,420);c.bezierCurveTo(-330,90,-190,40,-170,-60);c.bezierCurveTo(-190,-360,190,-360,170,-60);c.bezierCurveTo(190,40,330,90,330,420);c.closePath();c.fillStyle=BK;c.fill();ell(0,-105,112,140,'#2A0306');for(const d of[-1,1])ell(d*44,-120,24,9+3*Math.sin(t*7),'#FF3A38');rect(-260,190,520,300,'#1C0204',20);rect(-260,190,520,300,'#3A0508',20);rect(-240,210,480,260,BK,12);for(let i=0;i<5;i++)rect(-215,235+i*46,100+300*rnd(i+Math.floor(t*6)),20,i%2?WT:R1,4)},x,y,s)}
+function handy(x,y,s,f,r=0){G(()=>{rect(-190,-340,380,680,BK,50);rect(-165,-300,330,600,'#3A0508',24);f()},x,y,s,r)}
+function schloss(x,y,s,auf=0,col=WT,l=BK){G(()=>{c.beginPath();c.arc(0,-70-auf*50,75,Math.PI,0);c.lineTo(75,auf?-70:0);c.moveTo(-75,-70-auf*50);c.lineTo(-75,0);c.strokeStyle=col;c.lineWidth=32;c.stroke();rect(-120,-20,240,190,col,24);circ(0,60,24,l);rect(-9,60,18,60,l)},x,y,s)}
+shots([
+[(u,t,d,o)=>eil(u,t),
+ (u,t,d,o)=>{redbg(540,1200);hacker(540,1210,1.15,t);T2(u,o,d,'VODAFONE','GEHACKT',{f:.4})}],
+[(u,t,d,o)=>{dunkel(540,1200);handy(540,1240,1.05,()=>{for(const k of[0,.5]){const w=(t*1.4+k)%1;c.beginPath();c.arc(0,0,60+110*w,0,7);c.strokeStyle=hexA(R1,1-w);c.lineWidth=10;c.stroke()}anton('!',0,115,330,WT,'center')},Math.sin(t*28)*.03);T2(u,o,d,'KONZERN','BESTÄTIGT',{f:.4,dk:1})}],
+[(u,t,d,o)=>{redbg(540,1200);const z=eio(P(u,0,1.6)),k=lerp(48,72,z),cx=lerp(2,-2.5,z),cy=lerp(53,54.6,z);for(const n in MAP)if(n[0]!='_')karte(n,k,cx,cy,n=='United Kingdom'?BK:DR,n=='United Kingdom'?WT:'#8E1A20',540,1260);const p=KP([-1.5,52.6],k,cx,cy,540,1260);pin(p[0],p[1],t);big(u,o,'WENIGER ALS',420,170,WT);zahl(u,o+.4,25000,.9,680,260,WT);if(u>o+d*.55)big(u,o+d*.55,'IN GROSSBRITANNIEN',1660,170,WT)}],
+[(u,t,d,o)=>{hell(540,1200);G(()=>{rect(-400,-240,800,480,BK,44);rect(-400,-150,800,90,'#3A0508');rect(-340,-10,110,84,R1,14);for(let i=0;i<4;i++)anton(String(1000+Math.floor(rnd(i+Math.floor(t*9))*8999)),-340+i*178,185,86,WT)},540,1270,1,-.07+Math.sin(t*3)*.02);T2(u,o,d,'BERICHTE: AUCH','KONTONUMMERN',{f:.55})},
+ (u,t,d,o)=>{dunkel(540,1200);schloss(540,1290,2);T2(u,o,d,'PASSWÖRTER','NICHT DABEI?',{f:.45,dk:1})}],
+[(u,t,d,o)=>{redbg(540,1200);const k=lerp(85,100,eo(P(u,0,1.5)));for(const n in MAP)if(n[0]!='_')karte(n,k,10.4,51.2,n=='Germany'?BK:DR,n=='Germany'?WT:'#8E1A20',540,1230);anton('?',540,1390,420+16*Math.sin(t*9),WT,'center');T2(u,o,d,'UND WAS IST MIT','DEUTSCHLAND?',{f:.5,c1:WT})},
+ (u,t,d,o)=>{dunkel(540,1100);const k=1+1.2*(1-eo(P(u,o,.18)));T2(u,o,d,'DEUTSCHLAND:','KEINE HINWEISE',{f:.5,dk:1});G(()=>{rect(-400,-130,800,260,R1,30);rect(-374,-104,748,208,'#3A0508',18);anton('STAND JETZT',0,55,150,WT,'center')},540,1250,k,-.08)}],
+[(u,t,d,o)=>{hell(540,1200);G(()=>{rect(-370,-240,740,480,WT,20);poly([[-370,-225],[0,60],[370,-225],[370,-240],[-370,-240]],'#D9CFCE');line([[-365,-228],[0,60],[365,-228]],BK,14);const w=1+.08*Math.sin(t*10);G(()=>{poly([[0,-150],[165,130],[-165,130]],BK);anton('!',0,108,210,R1,'center')},0,130,w)},540,1240,1,Math.sin(t*4)*.04);T2(u,o,d,'VORSICHT BEI','FAKE-MAILS!',{f:.35})}],
+[abspann(['Quellen: Vodafone, TechCrunch,','Handelsblatt, BleepingComputer','Stand: 27.12.2026, 19:45 Uhr'])[1]]]);

@@ -70,3 +70,11 @@ V["steuerrot"]=[[("Dein Lohnzettel für Januar muss vielleicht neu gemacht werde
 [("Union und SPD streiten noch über die Reform.",None),("Eine Entscheidung könnte Ende Januar fallen.",None)],
 [("Dann soll die Entlastung rückwirkend gelten.",None),("Sicher ist das aber noch nicht.",None)],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["vodarot"]=[[("Eil-Meldung!","Eilmeldung!"),("Vodafone wurde von Hackern angegriffen.",None)],
+[("Das hat der Konzern jetzt bestätigt.",None)],
+[("Betroffen sind weniger als fünfundzwanzigtausend Kunden in Großbritannien.","Betroffen sind weniger als 25.000 Kunden in Großbritannien.")],
+[("Laut Berichten geht es auch um Kontonummern.",None),("Passwörter sollen nicht dabei sein.",None)],
+[("Und was ist mit Deutschland?",None),("Dafür gibt es bisher keine Hinweise.",None)],
+[("Trotzdem gilt: Vorsicht bei Mails, die nach deinen Daten fragen!","Trotzdem gilt, Vorsicht bei Mails, die nach deinen Daten fragen.")],
+[("Folge uns, dann verpasst du nichts!",None)]]

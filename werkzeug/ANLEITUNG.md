@@ -23,3 +23,9 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 - Bei ernsten Themen mit Toten: ruhige Bilder, kein Effekt auf Opferzahlen.
 - Bequemster Aufbau: `shots([[bild,bild],[bild],...])` mit einem Bild je Satz, `bild=(u,t,d,o)=>{...}` (u = Zeit im Bild, d = Satzlänge, o = Sprechbeginn). Titelpaar mit `T2(u,o,d,'ZEILE 1','ZEILE 2',{f:.5})`, das ordnet die Zeilen selbst an. Auf Karten `c1:WT,c2:'#FF8A7A'`, auf Dunkel `dk:1`. Ende: `abspann(['Quellen: ...'])`. Vorlagen: `bebenrot_s.js`, `polarrot_s.js`, `keltenrot_s.js`.
 - Europa- und Deutschlandkarte: `node karte_bauen.js`, dann `cp europa_karte.js name_karte.js`; Hilfen `dmap`, `karte`, `KP`, `pin`.
+
+## Eilmeldungen (Wunsch des Nutzers vom 27.12.2026: noch härterer Beat, andere Melodie, mehr Eilmeldung)
+
+- Beat: `MUSIK=music_eil.py ML=-8 DUCK=12 bash bauen.sh ...` (168 BPM, Sirene am Anfang).
+- In `name_s.js` zusätzlich `ALARM='EILMELDUNG   +++   KURZES THEMA'` setzen: blinkender Rahmen und Laufband (y 1722-1814, Texte darüber enden). Erstes Bild: `(u,t,d,o)=>eil(u,t)` zum gesprochenen „Eilmeldung!“.
+- Nur bei wirklich frischen Ereignissen. Vorlage: `vodarot_s.js`.
