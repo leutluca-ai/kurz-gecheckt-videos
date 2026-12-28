@@ -98,7 +98,7 @@ V["kubaangriff"]=[[("Die USA haben Kuba angegriffen!",None),("Das hat Präsident
 
 V["tag1228"]=[[("Das musst du heute wissen!",None)],
 [("Erstens: Die USA haben Kuba angegriffen.","Erstens, die USA haben Kuba angegriffen."),("Ziel war laut Trump eine Werft in Havanna.",None)],
-[("Zweitens: In Leverkusen ist ein Wohnhaus eingestürzt.","Zweitens, in Leverkusen ist ein Wohnhaus eingestürzt."),("Elf Menschen werden vermisst.",None)],
+[("Zweitens: In Leverkusen ist ein Wohnhaus eingestürzt.","Zweitens, in Leverkusen ist ein Wohnhaus eingestürzt."),("Mindestens ein Mensch ist tot, weitere werden vermisst.",None)],
 [("Drittens: Serbien hat einen neuen Präsidenten gewählt.","Drittens, Serbien hat einen neuen Präsidenten gewählt."),("Der Kandidat der Studenten bekam rund fünfundachtzig Prozent.","Der Kandidat der Studenten bekam rund 85 Prozent.")],
 [("Viertens: Russland will keine dauerhafte Waffenruhe in der Ukraine.","Viertens, Russland will keine dauerhafte Waffenruhe in der Ukraine.")],
 [("Und fünftens: Auch nächstes Jahr gibt es wohl rund drei Millionen Arbeitslose.","Und fünftens, auch nächstes Jahr gibt es wohl rund 3 Millionen Arbeitslose."),("Das erwartet die Bundesagentur für Arbeit.",None)],
