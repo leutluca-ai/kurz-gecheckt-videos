@@ -31,3 +31,8 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 - Nur bei wirklich frischen Ereignissen. Vorlage: `vodarot_s.js`.
 - Bei Unglücken mit Vermissten oder Toten ruhig bleiben: `RUHIG=true` (kein Blinken, kein Wackeln), keine Sirene, kein `eil()`, Zahlen nicht hochzählen, Musik `STIMMUNG=ernst MUSIK=music.py ML=-9 DUCK=10`. Vorlage: `leverrot_s.js`.
 - „Eilmeldung“ spricht die Stimme undeutlich („Einmeldung“): besser nur als Schrift zeigen.
+
+## Nachrichtenüberblick („Das musst du heute wissen“)
+
+- Vorlage `tag1228_s.js`: `thema(Nr, 'TITEL', 'fotoname', zeichnung, ['ZEILE 1','ZEILE 2'], [...])`, je Thema ein Bild im Rahmen, dazu Nummer und Fortschrittsbalken.
+- Echte Fotos nur mit freier Lizenz (z. B. Wikimedia Commons), immer mit „Archivfoto“, Name und Lizenz. Einbau: `python3 foto_bauen.py NAME ORDNER kuba=datei.jpg|Name, CC BY 4.0`. Fehlt ein Foto, wird die Zeichnung gezeigt.

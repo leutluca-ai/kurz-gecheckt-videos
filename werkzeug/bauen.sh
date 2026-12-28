@@ -3,7 +3,8 @@ set -e
 k=$1; T=$(cat $k.T); F=$((T*30)); D=$(((F+2)/3))
 [ -f ${k}_karte.js ] || : > ${k}_karte.js
 s=(); grep -q '^// STIL: rot' ${k}_s.js && s=(stil_rot.js)
-cat ${k}_karte.js ${s[@]} ${k}_s.js > $k.js
+f=(); [ -f ${k}_foto.js ] && f=(${k}_foto.js)
+cat ${k}_karte.js ${f[@]} ${s[@]} ${k}_s.js > $k.js
 [ -n "$VORSCHAU" ] && { node render.js $k shots; exit; }
 python3 ${MUSIK:-music.py} $k
 p=(); for i in 0 1 2; do e=$((i*D+D)); [ $e -gt $F ] && e=$F; node render.js $k vid $((i*D)) $e ${k}_$i.mp4 & p+=($!); done

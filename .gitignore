@@ -1,0 +1,4 @@
+werkzeug/tag*.js
+!werkzeug/tag*_s.js
+werkzeug/tag*.json
+werkzeug/*_foto.js
