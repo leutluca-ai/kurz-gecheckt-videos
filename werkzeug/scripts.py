@@ -86,3 +86,12 @@ V["leverrot"]=[[("In Leverkusen ist heute früh ein Wohnhaus eingestürzt.",None
 [("Zwei Häuser daneben wurden geräumt.","2 Häuser daneben wurden geräumt.")],
 [("Warum das Haus eingestürzt ist, weiß man noch nicht.",None)],
 [("Folge uns, wir halten dich auf dem Laufenden.",None)]]
+
+V["kubaangriff"]=[[("Die USA haben Kuba angegriffen!",None),("Das hat Präsident Trump heute mitgeteilt.",None)],
+[("Ziel war eine Militärwerft im Hafen von Havanna.",None)],
+[("Trump sagt, dort wurden Drohnen gebaut.",None),("Die Anlage soll zerstört sein.",None)],
+[("Ein Reporter in der Stadt hörte sechs Explosionen.","Ein Reporter in der Stadt hörte 6 Explosionen.")],
+[("Ob es Tote oder Verletzte gibt, ist noch nicht bekannt.",None)],
+[("Trump droht: Wenn Kuba zurückschlägt, kommt ein viel stärkerer Angriff.","Trump droht, wenn Kuba zurückschlägt, kommt ein viel stärkerer Angriff.")],
+[("Vieles ist noch nicht unabhängig bestätigt.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
