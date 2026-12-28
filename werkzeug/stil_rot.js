@@ -15,14 +15,14 @@ function plane(x,y,s,f=BK){G(()=>{poly([[-150,-14],[-205,-92],[-165,-92],[-100,-
 const MX=(o,k,cx,cy)=>[540+(o[0]-cx)*k*.92,1120-(o[1]-cy)*k];
 function land(n,k,cx,cy,f){for(const r of MAP[n]){c.beginPath();r.forEach((p,i)=>{const q=MX(p,k,cx,cy);i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1])});c.closePath();c.fillStyle=f;c.fill();c.strokeStyle='#FF4A44';c.lineWidth=3;c.stroke()}}
 const cut=(s,a)=>s>=a;
-let BADGE='AKTUELL',BADGE2='',CUT=[],ALARM=false; // in NAME_s.js setzen; CUT = Szenen mit hartem Schnitt beim 2. Satz
+let BADGE='AKTUELL',BADGE2='',CUT=[],ALARM=false,RUHIG=false; // in NAME_s.js setzen; CUT = Szenen mit hartem Schnitt beim 2. Satz
 render=function(t){let i=TL.length-1;while(i>0&&t<TL[i].start)i--;const s=t-TL[i].start,d=(i+1<TL.length?TL[i+1].start:TL[i].start+4)-TL[i].start;const cu=[0,...(CUT===true?TL[i].cues.slice(1).map(q=>q[0]-.08):TL[i].cues.length>1&&CUT.includes(i)?[TL[i].cues[1][0]-.08]:[])];let u=s;for(const a of cu)if(s>=a)u=s-a;
- const z=1.02+.035*Math.min(1,u/4)+.12*Math.exp(-u*14),sh=14*Math.exp(-u*9);c.save();c.translate(540+Math.sin(t*90)*sh,960+Math.cos(t*77)*sh);c.scale(z,z);c.translate(-540,-960);drawScene(i,t);c.restore();
+ const z=1.02+.035*Math.min(1,u/4)+.12*Math.exp(-u*14),sh=RUHIG?0:14*Math.exp(-u*9);c.save();c.translate(540+Math.sin(t*90)*sh,960+Math.cos(t*77)*sh);c.scale(z,z);c.translate(-540,-960);drawScene(i,t);c.restore();
  const g=c.createRadialGradient(540,960,600,540,960,1250);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.6)');c.fillStyle=g;c.fillRect(0,0,W,H);
  c.fillStyle='rgba(0,0,0,.10)';for(let y=0;y<H;y+=6)c.fillRect(0,y,W,2);const f=Math.floor(t*30);for(let n=0;n<420;n++){c.fillStyle=n%2?'rgba(255,255,255,.10)':'rgba(0,0,0,.18)';c.fillRect(rnd(n+f*1.7)*W,rnd(n*2.3+f)*H,4,4)}
- if(u<.12){c.fillStyle=`rgba(255,225,220,${.75*(1-u/.12)})`;c.fillRect(0,0,W,H)}
+ if(u<.12&&!RUHIG){c.fillStyle=`rgba(255,225,220,${.75*(1-u/.12)})`;c.fillRect(0,0,W,H)}
  c.font='60px Anton';rect(80,150,BADGE2?(BADGE.length>8?540:470):c.measureText(BADGE).width+104,76,BK,10);circ(122,188,14*(Math.floor(t*4)%2?1:.5),'#FF2A2A');anton(BADGE,156,212,60,WT);inter(BADGE2,BADGE.length>8?492:430,202,32,WT);
- if(ALARM){const bl=.35+.65*Math.abs(Math.sin(t*6));c.globalAlpha=bl;for(const r of[[0,0,W,18],[0,H-18,W,18],[0,0,18,H],[W-18,0,18,H]])rect(...r,'#FF2A2A');c.globalAlpha=1; // Alarmrahmen und Laufband
+ if(ALARM){const bl=RUHIG?0:.35+.65*Math.abs(Math.sin(t*6));c.globalAlpha=bl;for(const r of[[0,0,W,18],[0,H-18,W,18],[0,0,18,H],[W-18,0,18,H]])rect(...r,'#FF2A2A');c.globalAlpha=1; // Alarmrahmen und Laufband
   rect(0,1722,W,92,WT);rect(0,1722,W,8,BK);rect(0,1806,W,8,BK);c.font='64px Anton';const s1=ALARM+'   +++   ',w=c.measureText(s1).width;for(let x=-((t*330)%w);x<W;x+=w)anton(s1,x,1792,64,'#C9121C')}};
 // Alarmbild als Einstieg: eil(u,t) mit Blaulicht-Strahlen und riesigem Schriftzug
 function eil(u,t){redbg(540,960,Math.floor(t*7)%2?'#FF3A38':R1,R2);G(()=>{for(let i=0;i<10;i++){c.globalAlpha=.3;poly([[0,0],[Math.cos(i*.628)*1700,Math.sin(i*.628)*1700],[Math.cos(i*.628+.3)*1700,Math.sin(i*.628+.3)*1700]],BK);c.globalAlpha=1}},540,960,1,t*1.6);

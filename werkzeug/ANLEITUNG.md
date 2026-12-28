@@ -29,3 +29,5 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 - Beat: `MUSIK=music_eil.py ML=-8 DUCK=12 bash bauen.sh ...` (168 BPM, Sirene am Anfang).
 - In `name_s.js` zusätzlich `ALARM='EILMELDUNG   +++   KURZES THEMA'` setzen: blinkender Rahmen und Laufband (y 1722-1814, Texte darüber enden). Erstes Bild: `(u,t,d,o)=>eil(u,t)` zum gesprochenen „Eilmeldung!“.
 - Nur bei wirklich frischen Ereignissen. Vorlage: `vodarot_s.js`.
+- Bei Unglücken mit Vermissten oder Toten ruhig bleiben: `RUHIG=true` (kein Blinken, kein Wackeln), keine Sirene, kein `eil()`, Zahlen nicht hochzählen, Musik `STIMMUNG=ernst MUSIK=music.py ML=-9 DUCK=10`. Vorlage: `leverrot_s.js`.
+- „Eilmeldung“ spricht die Stimme undeutlich („Einmeldung“): besser nur als Schrift zeigen.

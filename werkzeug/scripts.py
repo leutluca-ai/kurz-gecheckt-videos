@@ -78,3 +78,11 @@ V["vodarot"]=[[("Eil-Meldung!","Eilmeldung!"),("Vodafone wurde von Hackern angeg
 [("Und was ist mit Deutschland?",None),("Dafür gibt es bisher keine Hinweise.",None)],
 [("Trotzdem gilt: Vorsicht bei Mails, die nach deinen Daten fragen!","Trotzdem gilt, Vorsicht bei Mails, die nach deinen Daten fragen.")],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["leverrot"]=[[("In Leverkusen ist heute früh ein Wohnhaus eingestürzt.",None)],
+[("Das Unglück passierte gegen halb vier im Stadtteil Alkenrath.",None)],
+[("Nach Angaben der Feuerwehr werden elf Menschen vermisst.",None),("Eine Person wurde gerettet.",None)],
+[("Die Helfer suchen in den Trümmern.",None),("Ein Feuer macht die Suche schwer.",None)],
+[("Zwei Häuser daneben wurden geräumt.","2 Häuser daneben wurden geräumt.")],
+[("Warum das Haus eingestürzt ist, weiß man noch nicht.",None)],
+[("Folge uns, wir halten dich auf dem Laufenden.",None)]]
