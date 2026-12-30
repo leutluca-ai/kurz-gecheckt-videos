@@ -111,3 +111,11 @@ V["tag1229"]=[[("Das musst du heute wissen!",None)],
 [("Viertens: Die Ukraine warnt vor einem neuen Großangriff mit Raketen.","Viertens, die Ukraine warnt vor einem neuen Großangriff mit Raketen.")],
 [("Und fünftens: Am Freitag steigt der Mindestlohn.","Und fünftens, am Freitag steigt der Mindestlohn."),("Dann gibt es mindestens vierzehn Euro sechzig pro Stunde.","Dann gibt es mindestens 14,60 Euro pro Stunde.")],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["tag1230"]=[[("Das musst du heute wissen!",None)],
+[("Erstens: Russland hat in der Nacht Kiew mit Raketen angegriffen.","Erstens, Russland hat in der Nacht Kiew mit Raketen angegriffen."),("In der Region ist mindestens ein Mensch tot.",None)],
+[("Zweitens: In Leverkusen ist die Zahl der Toten auf fünf gestiegen.","Zweitens, in Leverkusen ist die Zahl der Toten auf 5 gestiegen."),("Weitere Menschen werden noch vermisst.",None)],
+[("Drittens: Laut Trump reden die USA jetzt mit Kuba.","Drittens, laut Trump reden die USA jetzt mit Kuba."),("Kuba hatte nach dem Angriff die Beziehungen abgebrochen.",None)],
+[("Viertens: Heute entscheidet das Bundesverfassungsgericht über Asylverfahren am Flughafen.","Viertens, heute entscheidet das Bundesverfassungsgericht über Asylverfahren am Flughafen.")],
+[("Und fünftens: Hacker haben bei Google den Code von zwei KI-Modellen gestohlen.","Und fünftens, Hacker haben bei Google den Code von zwei KI-Modellen gestohlen."),("Hinweise auf gestohlene Nutzerdaten gibt es laut Google nicht.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]

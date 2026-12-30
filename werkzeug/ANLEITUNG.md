@@ -36,3 +36,4 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 
 - Vorlage `tag1228_s.js`: `thema(Nr, 'TITEL', 'fotoname', zeichnung, ['ZEILE 1','ZEILE 2'], [...])`, je Thema ein Bild im Rahmen, dazu Nummer und Fortschrittsbalken.
 - Echte Fotos nur mit freier Lizenz (z. B. Wikimedia Commons), immer mit „Archivfoto“, Name und Lizenz. Einbau: `python3 foto_bauen.py NAME ORDNER kuba=datei.jpg|Name, CC BY 4.0`. Fehlt ein Foto, wird die Zeichnung gezeigt.
+- Musik für den Überblick (Wunsch vom 30.12.2026, statt `music_hart.py`): `MUSIK=music_trap.py ML=-8 DUCK=12 bash bauen.sh ...` (Trap mit 808-Bass, Hi-Hats und Glocken).
