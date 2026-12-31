@@ -119,3 +119,11 @@ V["tag1230"]=[[("Das musst du heute wissen!",None)],
 [("Viertens: Heute entscheidet das Bundesverfassungsgericht über Asylverfahren am Flughafen.","Viertens, heute entscheidet das Bundesverfassungsgericht über Asylverfahren am Flughafen.")],
 [("Und fünftens: Hacker haben bei Google den Code von zwei KI-Modellen gestohlen.","Und fünftens, Hacker haben bei Google den Code von zwei KI-Modellen gestohlen."),("Hinweise auf gestohlene Nutzerdaten gibt es laut Google nicht.",None)],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["tag1231"]=[[("Das musst du heute wissen!",None)],
+[("Erstens: In der Ukraine gilt seit gestern Abend eine Waffenruhe.","Erstens, in der Ukraine gilt seit gestern Abend eine Waffenruhe."),("Sie soll zwei Tage lang halten.",None)],
+[("Zweitens: Heute endet der Tankrabatt.","Zweitens, heute endet der Tankrabatt."),("Der A-D-A-C rechnet mit rund siebzehn Cent mehr pro Liter.","Der ADAC rechnet mit rund 17 Cent mehr pro Liter.")],
+[("Drittens: Kuba widerspricht Trump.","Drittens, Kuba widerspricht Trump."),("Es gebe keine Verhandlungen mit den USA.",None)],
+[("Viertens: Zwei Frauen haben mit ihren Asylklagen in Karlsruhe Erfolg.","Viertens, zwei Frauen haben mit ihren Asylklagen in Karlsruhe Erfolg."),("Ihr Recht auf wirksamen Rechtsschutz wurde verletzt.",None)],
+[("Und fünftens: Die Polizei in Berlin hat rund fünf Tonnen Feuerwerk beschlagnahmt.","Und fünftens, die Polizei in Berlin hat rund 5 Tonnen Feuerwerk beschlagnahmt.")],
+[("Folge uns, und komm gut ins neue Jahr!",None)]]
