@@ -127,3 +127,11 @@ V["tag1231"]=[[("Das musst du heute wissen!",None)],
 [("Viertens: Zwei Frauen haben mit ihren Asylklagen in Karlsruhe Erfolg.","Viertens, zwei Frauen haben mit ihren Asylklagen in Karlsruhe Erfolg."),("Ihr Recht auf wirksamen Rechtsschutz wurde verletzt.",None)],
 [("Und fünftens: Die Polizei in Berlin hat rund fünf Tonnen Feuerwerk beschlagnahmt.","Und fünftens, die Polizei in Berlin hat rund 5 Tonnen Feuerwerk beschlagnahmt.")],
 [("Folge uns, und komm gut ins neue Jahr!",None)]]
+
+V["tag0101"]=[[("Das musst du heute wissen!",None)],
+[("Erstens: In Berlin gab es in der Silvesternacht mehr als zweihundert Festnahmen.","Erstens, in Berlin gab es in der Silvesternacht mehr als 200 Festnahmen."),("In Deutschland starb mindestens ein Mensch durch Feuerwerk.",None)],
+[("Zweitens: Das Deutschlandticket ist jetzt teurer.","Zweitens, das Deutschlandticket ist jetzt teurer."),("Es kostet sechsundsechzig Euro achtzig im Monat.","Es kostet 66,80 Euro im Monat.")],
+[("Drittens: Die Stromsteuer für Haushalte sinkt fast auf null.","Drittens, die Stromsteuer für Haushalte sinkt fast auf null.")],
+[("Viertens: Briefe kosten mehr.","Viertens, Briefe kosten mehr."),("Der Standardbrief steigt auf einen Euro fünfzehn.","Der Standardbrief steigt auf 1,15 Euro.")],
+[("Und fünftens: Donald Trump sagt, ein neuer Angriff auf den Iran steht nicht unmittelbar bevor.","Und fünftens, Donald Trump sagt, ein neuer Angriff auf den Iran steht nicht unmittelbar bevor.")],
+[("Folge uns, dann verpasst du nichts!",None)]]
