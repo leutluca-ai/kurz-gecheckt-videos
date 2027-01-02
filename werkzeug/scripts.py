@@ -161,3 +161,12 @@ V["iranupdate"]=[[("Update zum Iran: Jetzt wurden auch Atomanlagen angegriffen."
 [("Und Deutschland?",None),("Kanzler Merz hat das Sicherheitskabinett einberufen.",None),("Die Lufthansa streicht viele Flüge in den Nahen Osten.",None)],
 [("Trump sagt, die Angriffe gehen weiter.",None)],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["chamenei"]=[[("Trump sagt: Irans oberster Führer ist tot!","Trump sagt, Irans oberster Führer ist tot!")],
+[("Chamenei soll in der Nacht bei einem Luftangriff gestorben sein.",None)],
+[("Laut Berichten geht auch Israel davon aus.",None)],
+[("Aber der Iran bestreitet das.",None),("Der Außenminister sagt, Chamenei lebt.",None)],
+[("Donald Trump sagt, auch viele Generäle sind tot.",None)],
+[("Eine unabhängige Bestätigung gibt es noch nicht.",None)],
+[("Erst im vergangenen Jahr wurde sein Vater getötet.",None),("Der war vor ihm an der Macht.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
