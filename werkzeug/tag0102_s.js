@@ -20,3 +20,11 @@ thema(3,'TANKEN','zapf',(u,t)=>{rect(360,620,300,470,BK,30);rect(400,670,220,130
 thema(4,'KASCHMIR','berge',(u,t)=>{berge(1130,BK,1.1,3);rect(0,1120,1080,100,BK)},['LAWINEN:','DUTZENDE TOTE'],null),
 thema(5,'ENERGIE','lng',(u,t)=>{sea(1060,t);poly([[200,960],[880,960],[820,1080],[260,1080]],BK);for(let i=0;i<4;i++)circ(330+i*125,950,62,'#FFC9C2')},['EU VERBIETET','RUSSISCHES FLÜSSIGGAS'],null),
 [(u,t,d,o)=>{redbg(540,900);big(u,o,'BLEIB DRAN!',560,260,BK);G(()=>{rect(-330,-90,660,180,BK,40);anton('+ FOLGEN',0,48,130,WT,'center')},540,850,(1+.05*Math.abs(Math.sin(t*8)))*back(P(u,o+.2,.3)));c.globalAlpha=P(u,.3,.3);const z=['Quellen: ZDF, dpa, ADAC, Stuttgarter Zeitung, Euronews','Stand: 2.1.2027, 7:45 Uhr · Mit KI erstellt',...(typeof NACHWEIS=='undefined'?[]:NACHWEIS)];z.forEach((l,i)=>inter(l,540,1130+i*50,i<2?34:28,WT,'center',600));c.globalAlpha=1}]]);
+
+// Titelbild für das TikTok-Profil: Foto der wichtigsten Meldung, Datum und Schlagzeile (wichtige Teile zwischen y 250 und 1650)
+const TITEL_TAG={foto:'teheran',datum:'2. JANUAR',z1:'USA UND ISRAEL',z2:'GREIFEN IRAN AN'};
+function TITELBILD(){const T=TITEL_TAG;redbg(540,700);if(IMG[T.foto]){const[i,q]=IMG[T.foto],z=Math.max(1080/i.width,1000/i.height);c.save();c.beginPath();c.rect(0,0,1080,1000);c.clip();c.drawImage(i,540-i.width*z/2,500-i.height*z/2,i.width*z,i.height*z);const g=c.createLinearGradient(0,350,0,1000);g.addColorStop(0,'rgba(28,2,4,0)');g.addColorStop(1,'rgba(28,2,4,1)');c.fillStyle=g;c.fillRect(0,0,1080,1000);c.restore();inter('Archivfoto: '+q,1040,60,24,WT,'right',600)}
+ const u=c.createLinearGradient(0,1000,0,1920);u.addColorStop(0,'#1C0204');u.addColorStop(1,'#8E0A12');c.fillStyle=u;c.fillRect(0,999,1080,921);
+ rect(80,290,500,130,'#F0202A',18);anton(T.datum,330,395,fit(T.datum,440,110),WT,'center');
+ const a=fit(T.z1,920,230),b=fit(T.z2,920,260);anton(T.z1,540,1080,a,WT,'center');anton(T.z2,540,1110+b,b,'#FF8A7A','center');
+ rect(80,1400,920,170,WT,20);anton('DAS MUSST DU HEUTE WISSEN',540,1400+85+fit('DAS MUSST DU HEUTE WISSEN',850,130)*.4,fit('DAS MUSST DU HEUTE WISSEN',850,130),'#C9121C','center')}

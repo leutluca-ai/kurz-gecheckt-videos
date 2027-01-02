@@ -1,4 +1,5 @@
 // STIL: rot
+// Neuere Vorlage mit Titelbild: tag0102_s.js (siehe ANLEITUNG.md, Abschnitt Titelbilder)
 BADGE='NACHRICHTEN';BADGE2='31.12.';RUHIG=true;ALARM='DAS WICHTIGSTE HEUTE   +++   DONNERSTAG, 31. DEZEMBER';
 const IMG={},FOKUS={havanna:[.66,.5,1.5],kiewsky:[.6,.35,1.15],bverfg:[.5,.5,1],zapf:[.5,.5,1],feuerwerk:[.3,.5,1]},NACHWEIS=['Fotos: Wikimedia Commons, zugeschnitten','C. Pirkl, Mark König (CC BY-SA 4.0), G. Radig (CC BY-SA 3.0 DE)','Sasha India (CC BY 2.0)','creativecommons.org/licenses'];window.BEREIT=Promise.all(Object.entries(typeof FOTOS=='undefined'?{}:FOTOS).map(async([k,[s,q]])=>{const i=new Image();i.src=s;await i.decode();IMG[k]=[i,q]}));
 function rauch(x,y,t){for(let i=0;i<9;i++){const k=(t*.2+i/9)%1;c.globalAlpha=.45*(1-k)*Math.min(1,k*6);circ(x+Math.sin(i*2+t*.5)*50*k*2+k*90,y-k*520,45+120*k,'#120304')}c.globalAlpha=1}

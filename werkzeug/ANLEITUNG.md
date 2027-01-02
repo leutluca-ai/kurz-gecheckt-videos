@@ -38,3 +38,10 @@ Bildregeln: Banner bei y 104-196, Titel ab y 214, Text nicht unter y 1700, recht
 - Echte Fotos nur mit freier Lizenz (z. B. Wikimedia Commons), immer mit „Archivfoto“, Name und Lizenz. Einbau: `python3 foto_bauen.py NAME ORDNER kuba=datei.jpg|Name, CC BY 4.0`. Fehlt ein Foto, wird die Zeichnung gezeigt.
 - Ältere Musik für den Überblick (30. und 31.12.2026): `MUSIK=music_trap.py ML=-8 DUCK=12 bash bauen.sh ...` (Trap mit 808-Bass, Hi-Hats und Glocken).
 - Musik für alle neuen Videos ab 1.1.2027 (Wunsch vom 31.12.2026, Richtung „Matryoshka II“-Trend): `MUSIK=music_techno.py ML=-8 DUCK=12 bash bauen.sh ...` (eigener dunkler Techno, 144 BPM). Das Original von drenchrome nicht ins Video schneiden oder nachspielen, es ist geschützt.
+
+## Titelbilder (Wunsch des Nutzers vom 2.1.2027)
+
+- TikTok zeigt im Profil das erste Bild des Videos. `render.js` setzt darum in die ersten 3 Bilder automatisch das fertige Bild vom Ende des ersten Satzes. Anderer Zeitpunkt: `TITEL=2.3 bash bauen.sh ...`.
+- Vor dem Bauen ansehen: `node render.js NAME titel` erzeugt `sh/titel_NAME.jpg` (vorher einmal mit `VORSCHAU=1` bauen).
+- Tagesüberblick: eigenes Titelbild mit Foto, Datum und wichtigster Meldung. Vorlage ab jetzt `tag0102_s.js`; dort `TITEL_TAG={foto,datum,z1,z2}` jeden Tag anpassen. Fehlt das Foto, bleibt der rote Hintergrund.
+- Beim Einplanen in Metricool zusätzlich `"videoCoverMilliseconds": 0` mitschicken (bei älteren Videos ohne Titelbild den Zeitpunkt eines fertigen Bildes, z. B. 2300).
