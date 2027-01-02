@@ -135,3 +135,20 @@ V["tag0101"]=[[("Das musst du heute wissen!",None)],
 [("Viertens: Briefe kosten mehr.","Viertens, Briefe kosten mehr."),("Der Standardbrief steigt auf einen Euro fünfzehn.","Der Standardbrief steigt auf 1,15 Euro.")],
 [("Und fünftens: Donald Trump sagt, ein neuer Angriff auf den Iran steht nicht unmittelbar bevor.","Und fünftens, Donald Trump sagt, ein neuer Angriff auf den Iran steht nicht unmittelbar bevor.")],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["iranangriff"]=[[("Die USA und Israel haben den Iran angegriffen!",None),("Das hat Präsident Trump in der Nacht mitgeteilt.",None)],
+[("In Teheran und weiteren Städten gab es Explosionen.",None)],
+[("Israel sagt: Ziele waren Kommandeure, Raketen und die Luftabwehr.","Israel sagt, Ziele waren Kommandeure, Raketen und die Luftabwehr.")],
+[("Der Iran schlägt zurück.",None),("Er feuert Raketen auf Israel.",None)],
+[("Irans Staatsmedien melden Tote.",None),("Genaue Zahlen sind noch nicht bestätigt.",None)],
+[("An Silvester sagte Trump noch, ein Angriff steht nicht unmittelbar bevor.",None)],
+[("Vieles ist noch nicht unabhängig bestätigt.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
+
+V["tag0102"]=[[("Das musst du heute wissen!",None)],
+[("Erstens: Die USA und Israel haben den Iran angegriffen.","Erstens, die USA und Israel haben den Iran angegriffen."),("Der Iran feuert Raketen auf Israel.",None)],
+[("Zweitens: Die Waffenruhe in der Ukraine ist vorbei.","Zweitens, die Waffenruhe in der Ukraine ist vorbei."),("Kurz danach gab es wieder Luftalarm.",None)],
+[("Drittens: Tanken ist seit gestern rund siebzehn Cent teurer.","Drittens, Tanken ist seit gestern rund 17 Cent teurer."),("Ab Mittwoch gilt ein Preisdeckel.",None)],
+[("Viertens: Bei Lawinen in Kaschmir sind Dutzende Menschen gestorben.","Viertens, bei Lawinen in Kaschmir sind Dutzende Menschen gestorben.")],
+[("Und fünftens: Flüssiggas aus Russland ist in der EU jetzt verboten.","Und fünftens, Flüssiggas aus Russland ist in der EU jetzt verboten.")],
+[("Folge uns, dann verpasst du nichts!",None)]]
