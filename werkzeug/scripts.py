@@ -152,3 +152,12 @@ V["tag0102"]=[[("Das musst du heute wissen!",None)],
 [("Viertens: Bei Lawinen in Kaschmir sind Dutzende Menschen gestorben.","Viertens, bei Lawinen in Kaschmir sind Dutzende Menschen gestorben.")],
 [("Und fünftens: Flüssiggas aus Russland ist in der EU jetzt verboten.","Und fünftens, Flüssiggas aus Russland ist in der EU jetzt verboten.")],
 [("Folge uns, dann verpasst du nichts!",None)]]
+
+V["iranupdate"]=[[("Update zum Iran: Jetzt wurden auch Atomanlagen angegriffen.","Update zum Iran, jetzt wurden auch Atomanlagen angegriffen.")],
+[("Betroffen sind Natans und Isfahan.",None),("In Isfahan gibt es laut Iran keine erhöhte Strahlung.",None)],
+[("Der Iran meldet mehr als hundertfünfzig Tote.","Der Iran meldet mehr als 150 Tote.")],
+[("Nach eigenen Angaben greift der Iran Ziele in mehreren Ländern an.",None)],
+[("Ist Irans oberster Führer tot?",None),("Israelische Quellen sagen ja, der Iran bestreitet das.",None)],
+[("Und Deutschland?",None),("Kanzler Merz hat das Sicherheitskabinett einberufen.",None),("Die Lufthansa streicht viele Flüge in den Nahen Osten.",None)],
+[("Trump sagt, die Angriffe gehen weiter.",None)],
+[("Folge uns, dann verpasst du nichts!",None)]]
